@@ -1,0 +1,14 @@
+@model Usuario
+
+<h2>Excluir Usuário</h2>
+<p>Tem certeza que deseja excluir o usuário <strong>@Model.Nome</strong>?</p>
+
+<form method="post" action="/Usuario/DeleteConfirmed">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <button type="submit" style="background:#cc0000;color:white;padding:10px 20px;border:none;border-radius:4px;cursor:pointer;">
+        Sim, excluir
+    </button>
+</form>
+
+<br />
+<a href="/Usuario/Index">← Cancelar</a>

@@ -1,0 +1,24 @@
+@model Usuario
+
+<h2>Editar Usuário</h2>
+
+<form method="post" action="/Usuario/Edit">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    <label>Nome:</label>
+    <input type="text" name="Nome" value="@Model.Nome" required />
+
+    <label>Email:</label>
+    <input type="email" name="Email" value="@Model.Email" required />
+
+    <label>Senha:</label>
+    <input type="password" name="Senha" value="@Model.Senha" required />
+
+    <label>Telefone:</label>
+    <input type="text" name="Telefone" value="@Model.Telefone" required />
+
+    <button type="submit">Salvar Alterações</button>
+</form>
+
+<br />
+<a href="/Usuario/Index">← Voltar</a>

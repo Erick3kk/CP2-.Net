@@ -1,0 +1,39 @@
+@model List<Pet>
+
+<h2>Pets</h2>
+<a class="btn" href="/Pet/Create">+ Novo Pet</a>
+
+<table>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Dono (Id)</th>
+            <th>Nome</th>
+            <th>Raça</th>
+            <th>Idade</th>
+            <th>Peso</th>
+            <th>Sexo</th>
+            <th>Doenças</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Id</td>
+                <td>@p.UsuarioId</td>
+                <td>@p.Nome</td>
+                <td>@p.Raca</td>
+                <td>@p.Idade anos</td>
+                <td>@p.Peso kg</td>
+                <td>@p.Sexo</td>
+                <td>@p.Doencas</td>
+                <td>
+                    <a class="btn btn-warning" href="/Pet/Edit/@p.Id">Editar</a>
+                    <a class="btn btn-danger" href="/Pet/Delete/@p.Id">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

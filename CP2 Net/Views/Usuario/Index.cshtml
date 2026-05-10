@@ -1,0 +1,31 @@
+@model List<Usuario>
+
+<h2>Usuários</h2>
+<a class="btn" href="/Usuario/Create">+ Novo Usuário</a>
+
+<table>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nome</th>
+            <th>Email</th>
+            <th>Telefone</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.Id</td>
+                <td>@u.Nome</td>
+                <td>@u.Email</td>
+                <td>@u.Telefone</td>
+                <td>
+                    <a class="btn btn-warning" href="/Usuario/Edit/@u.Id">Editar</a>
+                    <a class="btn btn-danger" href="/Usuario/Delete/@u.Id">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

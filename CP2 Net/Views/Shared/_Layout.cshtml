@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CheckPoint002 - FIAP</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+        header { background: #003366; color: white; padding: 15px 30px; }
+        header a { color: white; margin-right: 20px; text-decoration: none; font-weight: bold; }
+        header a:hover { text-decoration: underline; }
+        .container { padding: 30px; }
+        table { border-collapse: collapse; width: 100%; background: white; }
+        table th { background: #003366; color: white; padding: 10px; }
+        table td { padding: 10px; border: 1px solid #ccc; }
+        table tr:nth-child(even) { background: #f9f9f9; }
+        a.btn { display: inline-block; padding: 8px 14px; background: #003366; color: white; text-decoration: none; border-radius: 4px; margin-bottom: 15px; }
+        a.btn-danger { background: #cc0000; }
+        a.btn-warning { background: #e68a00; }
+        form { background: white; padding: 20px; max-width: 500px; border-radius: 6px; }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input, select { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        button[type=submit] { margin-top: 15px; padding: 10px 20px; background: #003366; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button[type=submit]:hover { background: #00509e; }
+        h2 { color: #003366; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="/">Início</a>
+        <a href="/Usuario/Index">Usuários</a>
+        <a href="/Pet/Index">Pets</a>
+    </header>
+    <div class="container">
+        @RenderBody()
+    </div>
+</body>
+</html>

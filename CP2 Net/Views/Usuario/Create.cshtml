@@ -1,0 +1,22 @@
+@model Usuario
+
+<h2>Novo Usuário</h2>
+
+<form method="post" action="/Usuario/Create">
+    <label>Nome:</label>
+    <input type="text" name="Nome" required />
+
+    <label>Email:</label>
+    <input type="email" name="Email" required />
+
+    <label>Senha:</label>
+    <input type="password" name="Senha" required />
+
+    <label>Telefone:</label>
+    <input type="text" name="Telefone" required />
+
+    <button type="submit">Salvar</button>
+</form>
+
+<br />
+<a href="/Usuario/Index">← Voltar</a>

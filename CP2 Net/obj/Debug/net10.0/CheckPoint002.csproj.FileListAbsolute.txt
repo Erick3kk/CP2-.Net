@@ -1,0 +1,60 @@
+C:\Users\erick\Downloads\CheckPoint002\bin\Debug\net10.0\CheckPoint002.staticwebassets.runtime.json
+C:\Users\erick\Downloads\CheckPoint002\bin\Debug\net10.0\CheckPoint002.staticwebassets.endpoints.json
+C:\Users\erick\Downloads\CheckPoint002\bin\Debug\net10.0\CheckPoint002.exe
+C:\Users\erick\Downloads\CheckPoint002\bin\Debug\net10.0\CheckPoint002.deps.json
+C:\Users\erick\Downloads\CheckPoint002\bin\Debug\net10.0\CheckPoint002.runtimeconfig.json
+C:\Users\erick\Downloads\CheckPoint002\bin\Debug\net10.0\CheckPoint002.dll
+C:\Users\erick\Downloads\CheckPoint002\bin\Debug\net10.0\CheckPoint002.pdb
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.AssemblyInfoInputs.cache
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.AssemblyInfo.cs
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.csproj.CoreCompileInputs.cache
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.RazorAssemblyInfo.cache
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.RazorAssemblyInfo.cs
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\scopedcss\bundle\CheckPoint002.styles.css
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.dll
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\refint\CheckPoint002.dll
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.pdb
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\CheckPoint002.genruntimeconfig.cache
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\ref\CheckPoint002.dll
+C:\Users\erick\Downloads\CheckPoint002\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\bin\Debug\net10.0\CheckPoint002.staticwebassets.endpoints.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\bin\Debug\net10.0\CheckPoint002.staticwebassets.runtime.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\bin\Debug\net10.0\CheckPoint002.exe
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\bin\Debug\net10.0\CheckPoint002.deps.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\bin\Debug\net10.0\CheckPoint002.runtimeconfig.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\bin\Debug\net10.0\CheckPoint002.dll
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\bin\Debug\net10.0\CheckPoint002.pdb
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.AssemblyInfoInputs.cache
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.AssemblyInfo.cs
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.csproj.CoreCompileInputs.cache
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.RazorAssemblyInfo.cache
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.RazorAssemblyInfo.cs
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\scopedcss\bundle\CheckPoint002.styles.css
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.dll
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\refint\CheckPoint002.dll
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.pdb
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\CheckPoint002.genruntimeconfig.cache
+C:\Users\erick\Downloads\CP2 .net\CP2 Net\obj\Debug\net10.0\ref\CheckPoint002.dll

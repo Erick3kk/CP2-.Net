@@ -1,0 +1,34 @@
+@model Pet
+
+<h2>Novo Pet</h2>
+
+<form method="post" action="/Pet/Create">
+    <label>Id do Dono (Usuário):</label>
+    <input type="number" name="UsuarioId" required />
+
+    <label>Nome:</label>
+    <input type="text" name="Nome" required />
+
+    <label>Raça:</label>
+    <input type="text" name="Raca" required />
+
+    <label>Idade (anos):</label>
+    <input type="number" name="Idade" min="0" required />
+
+    <label>Peso (kg):</label>
+    <input type="number" step="0.1" name="Peso" min="0" required />
+
+    <label>Sexo:</label>
+    <select name="Sexo">
+        <option value="Macho">Macho</option>
+        <option value="Fêmea">Fêmea</option>
+    </select>
+
+    <label>Doenças:</label>
+    <input type="text" name="Doencas" placeholder="Nenhuma" />
+
+    <button type="submit">Salvar</button>
+</form>
+
+<br />
+<a href="/Pet/Index">← Voltar</a>
